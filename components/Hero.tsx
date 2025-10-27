@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
-import HeroImg from "@/public/landing-image.png";
+import HeroImg from "@/public/JASMIN.jpg";
 import Image from "next/image";
 
 export default function Hero() {
@@ -18,10 +18,10 @@ export default function Hero() {
             transition={{ duration: 0.5 }}
           >
             <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
-              Don-Pedro Senibo
+              Salami Jasmin
             </h1>
-            <h2 className="mt-2 text-2xl font-semibold text-primary">
-              Software Engineer
+            <h2 className="mt-2 text-2xl font-semibold text-jasmin">
+              Frontend Developer
             </h2>
           </motion.div>
 
@@ -31,8 +31,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            Full-stack engineer focused on React/Next.js (frontend) and Java/Spring Boot (backend).
-            I build secure, resilient, and performant web apps end-to-end.
+            Aspiring front-end developer with a growth mindset, focused on HTML, CSS, and JavaScript while learning React. Coachable, detail-oriented, and eager to contribute to real tasks and grow into a dependable engineer.
           </motion.p>
 
           <motion.div
@@ -41,7 +40,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
           >
-            <Button asChild>
+            <Button asChild className="bg-jasmin hover:bg-jasmin/95">
               <Link href="#contact">Get in touch</Link>
             </Button>
             <Button variant="outline" asChild>
@@ -50,7 +49,7 @@ export default function Hero() {
             {/* Résumé CTA */}
             <Button variant="ghost" asChild>
               <Link
-                href="/DON-PEDRO%20SENIBO%20RESUME.pdf"
+                href="/SALAMI%20JASMIN%20CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -66,26 +65,26 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.6 }}
           >
             <Link
-              href="https://www.linkedin.com/in/senibo-don-pedro"
+              href="https://linkedin.com/in/jasmin-salami-872b11263"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="text-muted-foreground hover:text-jasmin transition-colors"
             >
               <Linkedin className="h-5 w-5" />
               <span className="sr-only">LinkedIn</span>
             </Link>
             <Link
-              href="https://github.com/senibo-don-pedro"
+              href="https://github.com/missjasminthetb"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-muted-foreground hover:text-primary transition-colors"
+              className="text-muted-foreground hover:text-jasmin transition-colors"
             >
               <Github className="h-5 w-5" />
               <span className="sr-only">GitHub</span>
             </Link>
             <Link
-              href="mailto:senibodonpedro@gmail.com"
-              className="text-muted-foreground hover:text-primary transition-colors"
+              href="mailto:salamijasmin@gmail.com"
+              className="text-muted-foreground hover:text-jasmin transition-colors"
             >
               <Mail className="h-5 w-5" />
               <span className="sr-only">Email</span>

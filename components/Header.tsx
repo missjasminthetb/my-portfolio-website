@@ -23,7 +23,6 @@ export default function Header() {
     { name: "About", href: "#about" },
     { name: "Skills", href: "#skills" },
     { name: "Experience", href: "#experience" },
-    { name: "Projects", href: "#projects" },
     { name: "Education", href: "#education" },
     { name: "Contact", href: "#contact" },
   ]
@@ -39,7 +38,7 @@ export default function Header() {
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5">
             <span className="sr-only">Don-Pedro Senibo</span>
-            <span className="text-xl font-bold">DS</span>
+            <span className="text-xl font-bold">SJ</span>
           </Link>
         </div>
 
@@ -65,7 +64,7 @@ export default function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-sm font-medium text-foreground hover:text-primary transition-colors"
+                className="text-sm font-medium text-foreground hover:text-jasmin transition-colors"
               >
                 {item.name}
               </Link>
@@ -89,9 +88,9 @@ export default function Header() {
         <div className="hidden lg:flex lg:flex-1 lg:justify-end">
           <div className="flex items-center gap-2">
             {/* Resume button (desktop) */}
-            <Button asChild>
+            <Button asChild className="bg-jasmin hover:bg-jasmin/90">
               <Link
-                href="/DON-PEDRO%20SENIBO%20RESUME.pdf"
+                href="/SALAMI%20JASMIN%20CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
