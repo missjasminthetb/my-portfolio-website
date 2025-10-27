@@ -9,11 +9,11 @@ import type { Metadata } from "next"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Don-Pedro Senibo | Full-stack Software Engineer (React, Next.js, Java, Spring Boot)",
+  title: "Jasmin Salami| Frontend Developer Intern",
   description:
-    "Portfolio of Don-Pedro Senibo, a full-stack engineer focused on React/Next.js (frontend) and Java/Spring Boot (backend).",
+    "Portfolio of Salami Jasmin, a Frontend Developer",
   generator: "v0.dev",
-  icons: { icon: "/landing-image.png" },
+  icons: { icon: "/JASMIN.png" },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
